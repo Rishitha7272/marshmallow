@@ -1,0 +1,17 @@
+name: NexOps Fix
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  nexops-fix:
+    uses: Rishitha7272/NexOps/.github/workflows/nexops-fix-reusable.yml@main
+    secrets: inherit
+    with:
+      test_command: "pip install -q -e . pytest simplejson && python -m pytest -q"

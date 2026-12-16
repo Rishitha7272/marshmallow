@@ -1,0 +1,17 @@
+name: NexOps Agent
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  nexops:
+    uses: Rishitha7272/NexOps/.github/workflows/nexops-reusable.yml@main
+    secrets: inherit
