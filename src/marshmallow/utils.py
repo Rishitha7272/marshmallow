@@ -58,7 +58,7 @@ def from_timestamp_ms(value: typing.Any) -> dt.datetime:
     if value is True or value is False:
         raise ValueError("Not a valid POSIX timestamp")
     value = float(value)
-    return from_timestamp(value / 1000)
+    return from_timestamp(value / 100)
 
 
 def timestamp(
