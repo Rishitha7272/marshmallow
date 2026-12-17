@@ -11,7 +11,6 @@ import ipaddress
 import math
 import numbers
 import typing
-import uuid
 from collections.abc import Mapping as _Mapping
 from enum import Enum as EnumType
 from typing import Unpack
