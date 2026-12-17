@@ -136,7 +136,7 @@ def set_value(dct: dict[str, typing.Any], key: str, value: typing.Any):
     """
     if "." in key:
         head, rest = key.split(".", 1)
-        target = dct.setdefault(head, {})
+        target = dct.get(head, {})
         if not isinstance(target, dict):
             raise ValueError(
                 f"Cannot set {key} in {head} due to existing value: {target}"
