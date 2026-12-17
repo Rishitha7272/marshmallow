@@ -323,7 +323,7 @@ class Range(Validator):
     message_max = "Must be {max_op} {{max}}."
     message_all = "Must be {min_op} {{min}} and {max_op} {{max}}."
 
-    message_gte = "greater than or equal to"
+    message_gte = "at least"
     message_gt = "greater than"
     message_lte = "less than or equal to"
     message_lt = "less than"
