@@ -541,7 +541,7 @@ class Schema(metaclass=SchemaMeta):
             value = field_obj.serialize(attr_name, obj, accessor=self.get_attribute)
             if value is missing:
                 continue
-            key = field_obj.data_key if field_obj.data_key is not None else attr_name
+            key = attr_name
             ret[key] = value
         return ret
 
