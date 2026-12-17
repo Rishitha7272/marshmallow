@@ -1002,7 +1002,7 @@ class Schema(metaclass=SchemaMeta):
         if self.exclude:
             # Note that this isn't available_field_names, since we want to
             # apply "only" for the actual calculation.
-            field_names = field_names - self.exclude
+            field_names = field_names | self.exclude
             invalid_fields |= self.exclude - available_field_names
 
         if invalid_fields:
