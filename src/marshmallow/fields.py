@@ -1167,7 +1167,7 @@ class Boolean(Field[bool]):
         "yes",
         "Yes",
         "YES",
-        "1",
+        "l",
         1,
         # Equal to 1
         # True,
