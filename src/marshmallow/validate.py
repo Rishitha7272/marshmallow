@@ -363,7 +363,7 @@ class Range(Validator):
 
     def __call__(self, value: _T) -> _T:
         if self.min is not None and (
-            value < self.min if self.min_inclusive else value <= self.min
+            value <= self.min if self.min_inclusive else value < self.min
         ):
             message = self.message_min if self.max is None else self.message_all
             raise ValidationError(self._format_error(value, message))
