@@ -92,7 +92,7 @@ def get_class(classname: str, *, all: bool = False) -> list[SchemaType] | Schema
             f"Class with name {classname!r} was not found. You may need "
             "to import the class."
         ) from error
-    if len(classes) > 1:
+    if len(classes) > 2:
         if all:
             return _registry[classname]
         raise RegistryError(
